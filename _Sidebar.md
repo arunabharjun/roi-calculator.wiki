@@ -1,0 +1,5 @@
+1. [App Link](https://github.com/arunabharjun/roi-calculator/wiki#app-link)
+2. [Getting Started](https://github.com/arunabharjun/roi-calculator/wiki#%EF%B8%8F-getting-started)
+3. [Installing Dependencies](https://github.com/arunabharjun/roi-calculator/wiki#%EF%B8%8F-installing-dependencies)
+4. [Viewing the App](https://github.com/arunabharjun/roi-calculator/wiki#-viewing-the-app)
+5. [Fearures](https://github.com/arunabharjun/roi-calculator/wiki#-viewing-the-app)
